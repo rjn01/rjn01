@@ -1,87 +1,88 @@
-<h1 align="center">Hi 👋, I'm Rajan Puri</h1>
-
-  <a href="https://twitter.com/RJN_01">
-    <img align="left" alt="Rajan Puri | Twitter" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/twitter.svg" />
-  </a>
-  <a href="https://www.linkedin.com/in/-rajan-puri/">
-    <img align="left" alt="Rajan's LinkdeIN" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />
-  </a>
-  <a href="https://www.instagram.com/rajan_puri20/">
-    <img align="left" alt="Rajan's Instagram" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/instagram.svg" />
-  </a>
-  <a href="https://t.me/rjn01">
-    <img align="left" alt="Rajan's Telegram" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/telegram.svg" />
-  </a>
-
-<p align="left"> 
-
-<img src="https://komarev.com/ghpvc/?username=rjn01" alt="rjn01" /> 
-
-<img src="https://img.shields.io/github/followers/rjn01?style=social" alt="Followers" /> 
-
-<img src="https://badges.pufler.dev/repos/rjn01" alt="Repositories" /> 
-
+<!-- ===================== HEADER ===================== -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b0b0b,55:b83a00,100:ec4e0c&height=220&section=header&text=RAJAN%20PURI&fontSize=78&fontColor=f5e9dc&fontAlignY=36&animation=fadeIn&desc=DATA%20%C2%B7%20NETWORKS%20%C2%B7%20MACHINE%20LEARNING&descSize=16&descAlignY=58&descColor=e6e0d7" alt="Rajan Puri" />
 </p>
-
-<br>
 
 <p align="center">
-<img align="center" height="250" width="400" alt="GIF" src="https://github.com/rjn01/rjn01/blob/main/code.gif" />
+  <a href="https://github.com/rjn01">
+    <img src="https://readme-typing-svg.demolab.com?font=Bebas+Neue&size=30&duration=2600&pause=700&color=EC4E0C&center=true&vCenter=true&width=640&lines=Master's+student+in+Data+Science;Networks+%40+Fraunhofer+FOKUS;Python+%E2%80%A2+Machine+Learning+%E2%80%A2+Deep+Learning;Teaching+networks+to+judge+their+own+quality;Night+coder.+Energy+never+lies." alt="Typing intro" />
+  </a>
 </p>
-<br> 
 
-<h3>Talking about Personal Stuffs</h3>
+<p align="center">
+  <a href="https://www.linkedin.com/in/-rajan-puri/"><img src="https://img.shields.io/badge/LinkedIn-0b0b0b?style=for-the-badge&logo=linkedin&logoColor=ec4e0c" alt="LinkedIn" /></a>
+  <a href="https://twitter.com/RJN_01"><img src="https://img.shields.io/badge/X-0b0b0b?style=for-the-badge&logo=x&logoColor=ec4e0c" alt="X / Twitter" /></a>
+  <a href="https://www.instagram.com/rajan_puri20/"><img src="https://img.shields.io/badge/Instagram-0b0b0b?style=for-the-badge&logo=instagram&logoColor=ec4e0c" alt="Instagram" /></a>
+  <a href="https://t.me/rjn01"><img src="https://img.shields.io/badge/Telegram-0b0b0b?style=for-the-badge&logo=telegram&logoColor=ec4e0c" alt="Telegram" /></a>
+  <a href="mailto:rajanpuri.07@gmail.com"><img src="https://img.shields.io/badge/Mail-0b0b0b?style=for-the-badge&logo=gmail&logoColor=ec4e0c" alt="Email" /></a>
+  <a href="https://rjn01.github.io/"><img src="https://img.shields.io/badge/Resume-ec4e0c?style=for-the-badge&logo=readdotcv&logoColor=0b0b0b" alt="Resume" /></a>
+</p>
 
-- 📖 I’m currently learning new things on **[Coursera](https://www.coursera.org)**
-- 👨‍💻 All of my projects are available at **[PROJECTS](https://github.com/rjn01)**
-- 💬 Ask me about **Python, Machine Learning, Deep Learning** 
-- 📫 How to reach me:📬 **[Mail](rajanpuri.07@gmail.com)** 
-- ⚡ You can see my **[Resume](https://rjn01.github.io/)**
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=rjn01&label=PROFILE%20VIEWS&color=ec4e0c&style=for-the-badge" alt="Profile views" />
+  <a href="https://github.com/rjn01?tab=followers"><img src="https://img.shields.io/github/followers/rjn01?label=FOLLOWERS&style=for-the-badge&color=ec4e0c&labelColor=0b0b0b" alt="Followers" /></a>
+  <a href="https://github.com/rjn01?tab=repositories"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Frjn01&query=%24.public_repos&label=REPOS&style=for-the-badge&color=ec4e0c&labelColor=0b0b0b" alt="Public repos" /></a>
+</p>
 
-<h3>My Github Activity</h3>
+<!-- ===================== ABOUT ===================== -->
+## `// 01` WHO AM I
 
-<!--START_SECTION:activity-->
-1. 💪 Opened PR [#5976](https://github.com/jupyter/notebook/pull/5976) in [jupyter/notebook](https://github.com/jupyter/notebook)
-2. 🗣 Raised an issue [#5975](https://github.com/jupyter/notebook/issues/5975) in in [jupyter/notebook](https://github.com/jupyter/notebook)
-3. 💪 Opened PR [#72](https://github.com/gatsbyjs/gatsby-hi/pull/72) in [gatsbyjs/gatsby-hi](https://github.com/gatsbyjs/gatsby-hi)
-4. 💪 Opened PR [#5931](https://github.com/hasura/graphql-engine/pull/5931) in [hasura/graphql-engine](https://github.com/hasura/graphql-engine)
-5. 💪 Opened PR [#5823](https://github.com/jupyter/notebook/pull/5823) in [jupyter/notebook](https://github.com/jupyter/notebook)
-<!--END_SECTION:activity-->
+```python
+class RajanPuri:
+    studying   = "M.Sc. Data Science"
+    working_at = "Fraunhofer FOKUS  -  Networks"
+    building   = ["ML-based network quality checking", "AI for open 6G networks"]
+    ask_me     = ["Python", "Machine Learning", "Deep Learning", "Networks"]
+    peak_hours = "after midnight"
 
-**I'm a Night 🦉** 
-
-```text
-🌞 Morning    33 commits     ██████░░░░░░░░░░░░░░░░░░░░░░░░  17.46% 
-🌆 Daytime    11 commits     ███░░░░░░░░░░░░░░░░░░░░░░░░░░░  05.82% 
-🌃 Evening    46 commits     █████████░░░░░░░░░░░░░░░░░░░░░  24.33% 
-🌙 Night      99 commits     ████████████████░░░░░░░░░░░░░░  52.38%
-
+    def motto(self):
+        return "Energy never lies."
 ```
 
-<h3>My not so wondeful stats</h3>
-
-<img height="27" src="https://img.shields.io/badge/Rajan%20Puri'%20GitHub%20Stats%20-%20%F0%9F%92%BB-red.svg?&style=for-the-badge&logo=RajanPuri&logoColor=blue%22"/>
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=rjn01&show_icons=true&hide_border=true&show_owner=true&title_color=FFFF00&count_private=true&theme=dark&custom_title= Rajan's Github Stats &layout=compact" alt="Rajan Github Stats"/></p>
-
-<h3>GitHub Trophies 🏆</h3>
+<!-- ===================== STACK ===================== -->
+## `// 02` TOOLKIT
 
 <p align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy" target="_blank">
-    <img src="https://github-profile-trophy.vercel.app/?username=rjn01&theme=gruvbox&layout=compact&title_color=00FF00"/>
-  </a>
+  <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,anaconda,linux,bash,docker,kubernetes,git,github,vscode,react,vite,js&perline=8&theme=dark" alt="Tech stack" />
 </p>
 
-<br>
+<!-- ===================== LIVE STATS ===================== -->
+## `// 03` LIVE STATS
 
-<h3>Most used languages :heart: </h3>
-<p>
-<img align="left" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rjn01&title_color=FF69B4&custom_title=Most Used Languages :D &layout=compact&theme=highcontrast&langs_count=10" alt="Rajan's Most Used Languages" />
-<img align="right" src="https://github-readme-streak-stats.herokuapp.com/?user=rjn01&theme=radical&custom_title=streak-stats&hide_border=true&layout=compact" />
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=rjn01&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&bg_color=0b0b0b&title_color=ec4e0c&text_color=e6e0d7&icon_color=ec4e0c&ring_color=ec4e0c&custom_title=RAJAN%20%2F%2F%20GITHUB%20STATS" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rjn01&layout=compact&langs_count=8&hide_border=true&bg_color=0b0b0b&title_color=ec4e0c&text_color=e6e0d7&custom_title=MOST%20USED%20LANGUAGES" alt="Top languages" />
 </p>
 
-<br>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=rjn01&hide_border=true&background=0B0B0B&ring=EC4E0C&fire=EC4E0C&currStreakNum=F5E9DC&sideNums=F5E9DC&currStreakLabel=EC4E0C&sideLabels=E6E0D7&dates=8A8278&stroke=1D1A17" alt="Contribution streak" />
+</p>
 
-<h3>Wakatime Week Stats :octocat: </h3>
- <p>
- <img align="left" src="https://activity-graph.herokuapp.com/graph?username=rjn01&theme=dracula&layout=compact&title_color=FF69B4" alt="Rajan's Github Activity Graph" />
- </p>
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=rjn01&hide_border=true&bg_color=0b0b0b&color=e6e0d7&line=ec4e0c&point=f5e9dc&area=true&area_color=ec4e0c&title_color=ec4e0c&custom_title=CONTRIBUTIONS%20%2F%2F%20LAST%2031%20DAYS" alt="Contribution graph" />
+</p>
+
+<!-- ===================== SNAKE ===================== -->
+<p align="center">
+  <picture>
+    <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/rjn01/rjn01/output/snake-orange.svg" />
+  </picture>
+</p>
+
+<!-- ===================== ACTIVITY ===================== -->
+## `// 04` RECENT ACTIVITY
+
+<!--START_SECTION:activity-->
+<!--END_SECTION:activity-->
+
+<!-- ===================== TROPHIES ===================== -->
+## `// 05` TROPHIES
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=rjn01&theme=gruvbox&no-frame=true&no-bg=true&margin-w=6&column=7" alt="GitHub trophies" />
+</p>
+
+<!-- ===================== FOOTER ===================== -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ec4e0c,45:b83a00,100:0b0b0b&height=120&section=footer" alt="" />
+</p>
