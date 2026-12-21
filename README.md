@@ -58,28 +58,11 @@ class RajanPuri:
   <img src="https://streak-stats.demolab.com?user=rjn01&hide_border=true&background=0B0B0B&ring=EC4E0C&fire=EC4E0C&currStreakNum=F5E9DC&sideNums=F5E9DC&currStreakLabel=EC4E0C&sideLabels=E6E0D7&dates=8A8278&stroke=1D1A17" alt="Contribution streak" />
 </p>
 
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=rjn01&hide_border=true&bg_color=0b0b0b&color=e6e0d7&line=ec4e0c&point=f5e9dc&area=true&area_color=ec4e0c&title_color=ec4e0c&custom_title=CONTRIBUTIONS%20%2F%2F%20LAST%2031%20DAYS" alt="Contribution graph" />
-</p>
-
 <!-- ===================== SNAKE ===================== -->
 <p align="center">
   <picture>
     <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/rjn01/rjn01/output/snake-orange.svg" />
   </picture>
-</p>
-
-<!-- ===================== ACTIVITY ===================== -->
-## `// 04` RECENT ACTIVITY
-
-<!--START_SECTION:activity-->
-<!--END_SECTION:activity-->
-
-<!-- ===================== TROPHIES ===================== -->
-## `// 05` TROPHIES
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=rjn01&theme=gruvbox&no-frame=true&no-bg=true&margin-w=6&column=7" alt="GitHub trophies" />
 </p>
 
 <!-- ===================== FOOTER ===================== -->
